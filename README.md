@@ -1,5 +1,5 @@
 
-# Hi, I'm Zidan Naufal Firmansyah! 👋  
+# 🌸Hi, I'm Zidan Naufal Firmansyah! 👋  
 
 ![Typing SVG](https://readme-typing-svg.herokuapp.com/?lines=💭+Networking+DevOps+Cloud+🌐;🔐+Security+Linux,+DevSecOps+👋&center=true&size=20)
 
