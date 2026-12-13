@@ -39,7 +39,7 @@ I'm diving into the exciting world of **Cloud Computing**, **Security**, **DevOp
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat-square&logo=github&logoColor=white)](https://github.com/fleajion)
 [![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@zidannfyourbae999)
 [![Tryhackme](https://img.shields.io/badge/tryhackme-12100E?style=for-the-badge&logo=tryhackme&logoColor=red)](https://tryhackme.com/p/zidannfyourbae999)
-[![HackTheBox](https://img.shields.io/badge/hackthebox-12100E?style=for-the-badge&logo=hackthebox&logoColor=green)]([https://profile.hackthebox.com/profile/019c700e-0469-70d1-823f-85038a1554ec?utm_medium=copy_url]))
+[![HackTheBox](https://img.shields.io/badge/hackthebox-12100E?style=for-the-badge&logo=hackthebox&logoColor=green)]([https://profile.hackthebox.com/profile/019c700e-0469-70d1-823f-85038a1554ec?utm_medium=copy_url])
 [![Email](https://img.shields.io/badge/Email-zidanfirmansyah700@gmail.com-red?style=flat-square&logo=gmail&logoColor=white)](mailto:zidanfirmansyah700@gmail.com)
 [![Email](https://img.shields.io/badge/Email-zidannfyourbae999@gmail.com-red?style=flat-square&logo=gmail&logoColor=white)](mailto:zidannfyourbae999@gmail.com)
 
