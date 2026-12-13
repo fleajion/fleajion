@@ -3,7 +3,7 @@
 </p>
 
 
-# 🌸Hi, I'm Zidan Naufal Firmansyah! 👋  
+# 🌸 Hi, I'm Zidan Naufal Firmansyah! 👋  
 
 ![Typing SVG](https://readme-typing-svg.herokuapp.com/?lines=💭+Networking+DevOps+Cloud+🌐;🔐+Security+Linux,+DevSecOps+👋&center=true&size=20)
 
@@ -17,6 +17,8 @@ I'm diving into the exciting world of **Cloud Computing**, **Security**, **DevOp
 - 🛠 Building small projects to apply concepts in **Networking** and **System Administration**.
 - 📊 Revisiting **Security Analysis** skills with Python and visualization tools.
 - 🔧 building tools to help  **Security Analysis BlueTeam, RedTeam and Security Research** using Bash/Unix Linux and Python
+
+# 🌸Keep learning, 決して諦めないで。! 🚀 
 
 ### My Tech Stack
 
