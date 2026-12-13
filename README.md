@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./tumblr_d97e10927b303baabd62bd0ecee9092e_161a71ac_500.gif" width="600" alt="Retro Pixel Banner">
+  <img src="./e6d7207d515a89b34a9b89b0da38c5ab.gif" width="600" alt="Retro Pixel Banner">
 </p>
 
 
