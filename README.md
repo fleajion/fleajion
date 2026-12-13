@@ -1,4 +1,6 @@
-<img width="512" height="300" alt="image" src="https://github.com/user-attachments/assets/2dc223ad-f0a7-4192-9084-013d645e8799" />
+<p align="center">
+  <img src="./tumblr_d97e10927b303baabd62bd0ecee9092e_161a71ac_500.gif" width="600" alt="Retro Pixel Banner">
+</p>
 
 
 # 🌸Hi, I'm Zidan Naufal Firmansyah! 👋  
