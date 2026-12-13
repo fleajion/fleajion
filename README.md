@@ -1,3 +1,4 @@
+<img width="500" height="288" alt="image" src="https://github.com/user-attachments/assets/6e3b2fd5-e739-44da-8804-c3c00611b2f5" />
 
 # 🌸Hi, I'm Zidan Naufal Firmansyah! 👋  
 
