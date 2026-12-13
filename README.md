@@ -9,13 +9,14 @@
 
 🌟 **Aspiring Cloud & DevOps Engineer | Cyber Security | Network Engineer**  
 
-I'm diving into the exciting world of **Cloud Computing**, **DevOps**, and **Networking** while also exploring **Security Analysis**. I believe in learning by doing, and I'm building my skills step-by-step through projects, tutorials, and certifications. 
+I'm diving into the exciting world of **Cloud Computing**, **Security**, **DevOps**, **DevSecOps**, and **Networking** while also exploring **Security Analysis**. I believe in learning by doing, and I'm building my skills step-by-step through projects, tutorials, and certifications. 
 
 ### 🚀 **Current Focus**
 - 🌱 Learning **DevOps tools Cyber Security Network Engineer** 
-- ☁️ Exploring **Cloud platforms** 
+- ☁️ Exploring **Cloud platforms LLM AI** 
 - 🛠 Building small projects to apply concepts in **Networking** and **System Administration**.
-- 📊 Revisiting **Security Analysis** skills with Python and visualization tools. 
+- 📊 Revisiting **Security Analysis** skills with Python and visualization tools.
+- 🔧 building tools to help  **Security Analysis BlueTeam, RedTeam and Security Research** using Bash/Unix Linux and Python
 
 ### My Tech Stack
 
